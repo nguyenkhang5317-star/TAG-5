@@ -1,0 +1,24 @@
+# ===== Eclipse City — repository ignores =====
+# Unreal Engine build / local artifacts (never commit these)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+
+# Project/solution files (regenerate via right-click .uproject)
+*.sln
+*.vcxproj
+*.vcxproj.*
+*.xcworkspace
+
+# Packaging output
+Build/Win64/
+Build/Mac/
+Build/Linux/
+Build/IOS/
+Build/Android/
+
+# Local config
+*.local

@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "Games",
+	"Description": "ECLIPSE CITY - an original 3D open-world action adventure built with Unreal Engine 5. A grounded urban mystery set in a fictional coastal metropolis.",
+	"DisabledPlugins": [],
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "ChaosVehiclesPlugin", "Enabled": true },
+		{ "Name": "MassEntity", "Enabled": true },
+		{ "Name": "MassGameplay", "Enabled": true },
+		{ "Name": "StateTree", "Enabled": true },
+		{ "Name": "SmartObjects", "Enabled": true },
+		{ "Name": "EnvironmentQueryEditor", "Enabled": true },
+		{ "Name": "Niagara", "Enabled": true },
+		{ "Name": "Metasound", "Enabled": true },
+		{ "Name": "GeometryCollectionPlugin", "Enabled": true },
+		{ "Name": "PCG", "Enabled": true },
+		{ "Name": "ChaosEditor", "Enabled": true },
+		{ "Name": "ControlRig", "Enabled": true },
+		{ "Name": "AnimationWarping", "Enabled": true },
+		{ "Name": "MotionWarping", "Enabled": true },
+		{ "Name": "CommonUI", "Enabled": false },
+		{ "Name": "MetaHuman", "Enabled": false }
+	],
+	"Modules": [
+		{
+			"Name": "EclipseCity",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
